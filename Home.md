@@ -1,4 +1,4 @@
-This is an exact copy of the original Minuit2 sources from ROOT.
+This is an exact copy of the original Minuit2 sources from ROOT. Given there are no changes, the instructions for maintainers are in a GitHub wiki.
 
 #### How to create a new release, for maintainers:
 
