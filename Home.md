@@ -1,5 +1,7 @@
 This is an exact copy of the original Minuit2 sources from ROOT. Given there are no changes, the instructions for maintainers are in a GitHub wiki.
 
+> Warning: define `MATHCORE_STANDALONE` for now to build; patch submitted to ROOT.
+
 #### How to create a new release, for maintainers:
 
 I'm assuming that ROOT and Minuit2 are side by side in the instructions below, though they don't need to be. I'm translating my commands into bash from fish, so hopefully there are no errors; feel free to use common sense when copying commands.
