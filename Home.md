@@ -47,3 +47,11 @@ git push --tags
 ```
 
 (There may be a `.ci` folder there than I ignore)
+
+
+### Other resources
+
+* @jstrube has a standalone version of Minuit2 from the ROOT distro. It is automatically being built for a variety of platforms:
+https://github.com/JuliaBinaryWrappers/Minuit2_jll.jl/releases
+    - This is accomplished using https://binarybuilder.org/
+    - The build script is here: https://github.com/JuliaPackaging/Yggdrasil/tree/master/M/Minuit2 (with a patch)
